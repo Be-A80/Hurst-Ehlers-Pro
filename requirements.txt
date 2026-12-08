@@ -2,5 +2,6 @@ streamlit
 pandas
 numpy
 ccxt
+yfinance
 plotly
 scipy
